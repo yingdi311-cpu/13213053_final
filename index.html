@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="高慇鍉 Didi 的美式復古聖誕作品集">
+<title>Unwrap My Creativity | Didi's Portfolio</title>
+<link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="wordmark" href="#home">Didi<span>✦</span></a><nav aria-label="主選單"><a href="#home">聖誕樹</a><a href="#gifts">拆禮物</a></nav><a class="edition" href="#gifts">PORTFOLIO <span>2026</span></a></header>
+<aside class="chimney" aria-label="瀏覽進度"><div class="chimney-cap"></div><div class="chimney-bricks"></div><button class="santa" id="santa" aria-label="回到網站頂端" title="回到頂端"><span class="santa-hat"></span><span class="santa-head"><i></i></span><span class="santa-body"><i></i></span><span class="santa-arm a"></span><span class="santa-arm b"></span><span class="santa-leg a"></span><span class="santa-leg b"></span></button><span class="chimney-label">SCROLL</span></aside>
+<aside class="music-player" aria-label="聖誕背景音樂">
+  <audio id="mistletoe-music" src="audio/mistletoe.mp3" loop preload="none"></audio>
+  <audio id="christmas-music" src="audio/christmas.mp3" loop preload="none"></audio>
+  <button id="mistletoe-toggle" class="music-toggle" type="button" aria-label="播放 Mistletoe" aria-pressed="false"><span class="music-note" aria-hidden="true">♫</span><span>Mistletoe</span><span class="track-icon" aria-hidden="true">▶</span></button>
+  <button id="music-toggle" class="music-toggle" type="button" aria-label="播放 Jingle Bells" aria-pressed="false"><span class="music-note" aria-hidden="true">♫</span><span>Jingle Bells</span><span class="track-icon" aria-hidden="true">▶</span></button>
+  <label for="music-volume" class="music-volume-label">音量</label><input type="range" id="music-volume" min="0" max="100" value="35" aria-label="音樂音量">
+  <span id="music-status" class="music-status" role="status"></span>
+  <section id="local-music-panel" class="local-music-panel" hidden aria-label="設定 Mistletoe 離線音樂">
+    <button type="button" class="local-close" aria-label="關閉音樂設定">×</button>
+    <strong>Mistletoe · Justin Bieber</strong><p>請選取你有權使用的歌曲音檔，就能離線播放。</p>
+    <label class="file-choice" for="mistletoe-file">選擇本機音檔</label><input id="mistletoe-file" type="file" accept="audio/*,.mp3,.m4a,.wav" class="audio-file">
+    <p>如需每次開啟都能播放，請將 MP3 命名為 <code>mistletoe.mp3</code>，放入網站的 <code>audio</code> 資料夾。</p>
+    <a href="https://open.spotify.com/track/32OWobmyAz8J2qA8iWekyS" target="_blank" rel="noopener noreferrer">官方 Spotify（需連網）↗</a>
+  </section>
+</aside>
+<div class="flight-overlay" id="flight-overlay" hidden aria-hidden="true"><span class="flight-trail"></span><div class="flight-sleigh"><img src="images/santa-sleigh.png" alt=""></div></div>
+<main>
+<section id="home" class="tree-section" aria-label="透過聖誕樹探索作品">
+  <div class="snow" aria-hidden="true"></div>
+  <div class="hero-copy"><div class="smallcaps"><span>✦</span> DIDI'S HOLIDAY COLLECTION</div><h1>Unwrap<br><em>my</em> Creativity<span>.</span></h1><p class="hero-name">高慇鍉 <span>·</span> Didi's Portfolio</p><p>平面設計、插畫創作與素描作品。<br>十件創作，藏在聖誕樹的裝飾與禮物中。</p><a class="jump" href="#gifts">瀏覽作品分類 <span>↘</span></a><p class="hint">點擊樹上的裝飾，探索每件作品。</p></div>
+  <div class="tree" id="tree"><div class="tree-backup" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><span></span></div><div class="tree-art" aria-hidden="true"></div><div class="tree-lights" aria-hidden="true"></div><div id="ornaments"></div></div>
+  <div class="tree-note"><span>✦</span><a href="#gifts">打開樹下的禮物 ↓</a></div>
+</section>
+<section id="gifts" class="gift-section">
+  <div class="section-head"><p class="smallcaps">SELECTED WORKS</p><h2>Unwrap <em>the works.</em></h2><p>選擇禮物盒，即可切換作品分類。</p></div>
+  <div id="gift-tabs" role="tablist" aria-label="作品分類" class="gift-tabs"></div>
+  <div id="gift-panel" class="gift-panel" role="tabpanel" tabindex="0" aria-live="polite"></div>
+</section>
+<footer class="portfolio-footer"><span>© 2026 DIDI · PORTFOLIO</span><a href="#home" class="return-sleigh"><span aria-hidden="true">✦</span> 搭雪橇回到聖誕樹 ↑</a></footer>
+</main>
+<dialog id="detail" aria-labelledby="detail-title"><button class="close" aria-label="關閉作品">×</button><div class="detail-grid"><img id="detail-image" alt=""><div><p class="smallcaps" id="detail-type"></p><h2 id="detail-title"></h2><p id="detail-desc"></p><div class="detail-controls"><button id="prev" aria-label="上一件作品">←</button><button id="next" aria-label="下一件作品">→</button></div></div></div></dialog>
+</body></html>
